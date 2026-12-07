@@ -19,6 +19,7 @@
         { action = "shell"; resource = "git status *"; effect = "allow"; }
         { action = "shell"; resource = "git diff *"; effect = "allow"; }
         { action = "shell"; resource = "git stat *"; effect = "allow"; }
+        { action = "shell"; resource = "git show *"; effect = "allow"; }
         { action = "shell"; resource = "git push *"; effect = "deny"; }
         { action = "shell"; resource = "grep *"; effect = "allow"; }
         { action = "shell"; resource = "rg *"; effect = "allow"; }
